@@ -23,17 +23,24 @@
 {% Description(s) of tasks/responsibilities
   \begin{cvitems}
     \item {Building software solutions to optimize business workflows and in-house tools for management and analytics}
-    \item {Built a full stack analytics engine serving different dashboards, REST APIs and an LLM Chat Assistant ; with React, Node.JS/Express, Python and Oracle.} \begin{itemize}
+    \item {Built a full stack analytics engine serving different dashboards of \textbf{ State Bank of Pakistan's Asaan Mobile Account \& Agent-Interoperability Scheme}, REST APIs and an LLM Chat Assistant ; with React, Node.JS/Express, Python and Oracle.} \begin{itemize}
       \item {Utilized \textbf{Python+Oracle} data pipeline to join transaction tables of >30M and >14M rows into an aggregated json snapshot reducing load time from \textbf{\approx 60 seconds to < 1 second .}}
       \item {Built an Agentic Chat Assistant using LLM tool calling with \textbf{Ollama}; wrote 6 different tools for data-retrieval, with a multi-tool call loop, thread-based session persistance, and \textbf{SQLite DB} for chat history storage and restarts.}
       \item {Implemented layered guard-rails for AI security against hallucination and prompt injection: a Pre-flight LLM classifier to detect the scope of queries, and hardened system prompt boundaries to ensure tool-returned answers.}
       \item {Built a client side geospatial Agent-Locator utility using \textbf{Deck.gl, MapLibreGL and SuperCluster} to track activity of AIO Agents across Pakistan.}
-      \item {Built a zero-dependency Node gateway serving all SPAs and consolidated all four different services onto a single port.}
       \end{itemize}
-    \item {Relying on AI coding tools \textbf{ClaudeCode, OpenCode, Codex} for rapid prototyping, exploring new technologies and creating secure-by-design applications.}
+    \item{Worked on training the core ML model VRG's Fraud Detection system}\begin{itemize}
+        \item{Prepared and labelled Millions of transactions for Machine Learning}
+        \item{Parallelized the training phase by using bayesian optimization techniques with \textbf{Optuna Studies}.}
+        \item{Implemented a Model Registry with ML flow for dynamic model selection, thresholding, evaluation and fallbacks in case of degraded performance.}
+        \item{Achieved over \textbf{87\%} accuracy with self labelled data. }
+        \end{itemize}
+    \item{Aggregated cash-in and cash-out events from all MBE ATM Terminals in Canada into a single dataset, and wrote a created an LSTM based Deep-Learning model to accurately and preemptively forecast stale-cash losses and cash-out events.}
     \item {Built an internal suite utilizing \textbf{Python/Flask framework} to automate daily reporting for State Bank of Pakistan and partner banks for regulatory compliance.}
     \item {Working closely with Cybersecurity team to perform vulnerability assessment of in-house apps with \textbf{SAST \& DAST} tools}
-    \end{cvitems}
+    \item {Relying on AI coding tools \textbf{ClaudeCode, OpenCode, Codex} for rapid prototyping, exploring new technologies and creating secure-by-design applications.}
+  
+  \end{cvitems}
 }
 
 \vspace{\myspacing}
