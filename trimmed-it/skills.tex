@@ -1,0 +1,58 @@
+%-------------------------------------------------------------------------------
+%	SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Competenze}
+\renewenvironment{cvskills}{%
+  \vspace{\acvSectionContentTopSkip}
+  \vspace{-2.0mm}
+  \begin{center}
+    % Change 'r' to 'l' for left alignment of the category column
+    % Adjust 'L{12.5cm}' if you want to change the width of the skills column
+    \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} l L{12.5cm}}
+  }{%
+    \end{tabular*}
+  \end{center}
+}
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%-------------------------------------------------------------------------------
+\begin{cvskills}
+
+%---------------------------------------------------------
+  \cvskill
+    {Lingue} % Category
+    {Inglese (C1), Italiano (B1), Francese (A1), Urdu/Hindi (madrelingua)} % Skills
+
+%---------------------------------------------------------
+  \cvskill
+    {Programmazione} % Category
+    {Python, C++, TypeScript, Rust, Go, SQL} % Skills
+
+%---------------------------------------------------------
+  \cvskill
+    {Machine Learning} % Category
+    {PyTorch, TensorFlow, Hugging Face Transformers, CatBoost, Optuna} % Skills
+
+%---------------------------------------------------------
+  \cvskill
+    {LLM e agenti} % Category
+    {Ollama, LangChain, LiteLLM, OpenRouter, MCP, ChromaDB} % Skills
+
+%---------------------------------------------------------
+  \cvskill
+    {MLOps} % Category
+    {MLflow, Docker, ONNX, llama.cpp} % Skills
+
+%---------------------------------------------------------
+  \cvskill
+    {Back-end e dati} % Category
+    {Flask, Node.js, React, Tokio, REST, Oracle, SQLite} % Skills
+
+%---------------------------------------------------------
+  \cvskill
+    {Sicurezza} % Category
+    {Hardening Linux, SAST/DAST, Nmap, Metasploit} % Skills
+
+%---------------------------------------------------------
+\end{cvskills}

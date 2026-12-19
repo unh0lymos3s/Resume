@@ -1,0 +1,65 @@
+%----------------------------------------------------------------------------------------
+%	SECTION TITLE
+%----------------------------------------------------------------------------------------
+
+\cvsection{Progetti}
+
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+% Plain blue link: upright, not bold
+\newcommand*{\cvlink}[2]{{\upshape\mdseries\color{blue}\href{#1}{#2}}}
+
+\begin{cventries}
+
+%------------------------------------------------
+
+\cventry
+{Ricercatore (tesi triennale)} % Affiliation/role
+{Hades: sistema di rilevamento delle intrusioni basato su IA} % Organization/group
+{\cvlink{https://jict.ilmauniversity.edu.pk/arc/Vol18/i2p2}{(Articolo)}} % Location
+{} % Date(s)
+{% Description(s) of experience/contributions/knowledge
+  \begin{cvitems}
+    \item {Modello ibrido: \textbf{LSTM autoencoder} per comprimere le feature e \textbf{CatBoost} per la classificazione, confrontato con altri algoritmi.}
+  \end{cvitems}
+  \vspace{4mm} % Keeps a one-line description tight; remove if you add more bullets
+}
+
+
+%------------------------------------------------
+
+\cventry
+{Software Engineer} % Affiliation/role
+{Dorq: motore di backtesting basato su IA} % Organization/group
+{\cvlink{https://unh0lymos3s.github.io/Dorq}{unh0lymos3s.github.io/Dorq}} % Location
+{} % Date(s)
+{% Description(s) of experience/contributions/knowledge
+  \begin{cvitems}
+    \item {Motore di backtesting che genera strategie di trading da paper di ricerca macroeconomica, con dashboard in React.}
+    \item {\textbf{SmolDocling} analizza i paper; agenti locali \textbf{Ollama} scrivono la strategia, testata con \textbf{Alpaca} e \textbf{yFinance}. \textbf{Python, React.js}.}
+  \end{cvitems}
+}
+
+\vspace{\myspacing}
+\vspace{1mm} % Extra space above the Pinkeye heading
+
+%------------------------------------------------
+
+\cventry
+{Software/Security Engineer} % Affiliation/role
+{Pinkeye: framework di cyber kill chain per professionisti della sicurezza} % Organization/group
+{\cvlink{https://unh0lymos3s.github.io/Pinkeye}{unh0lymos3s.github.io/Pinkeye}} % Location
+{} % Date(s)
+{% Description(s) of experience/contributions/knowledge
+  \begin{cvitems}
+    \item {Framework agentico open source che automatizza ricognizione di rete, VAPT ed exploitation, in sandbox e con limiti di perimetro.}
+    \item {Agenti di ricognizione e attacco che usano \textbf{NMAP, ZAP, FFuF, Nikto, Nuclei, Metasploit, VirusTotal}. \textbf{TypeScript, Python}.}
+  \end{cvitems}
+}
+
+\vspace{\myspacing}
+
+%------------------------------------------------
+
+\end{cventries}
